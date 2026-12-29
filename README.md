@@ -1,10 +1,16 @@
 # atlas-144-generativemidi
 
-Euclidean + Markov + cellular automata + Lorenz/Brownian/Perlin + L-system MIDI generator
+**Orbit generator** · Generate patterns with evolving musical rules.
+
+![Atlas 144 Orbit generator CLAP editor with Pulses, Chaos, Span and Seed controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [joshband/GenerativeMIDI](https://github.com/joshband/GenerativeMIDI) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Euclidean + Markov + cellular automata + Lorenz/Brownian/Perlin + L-system MIDI generator
 
 ## Download (Linux & macOS CLAP)
 
